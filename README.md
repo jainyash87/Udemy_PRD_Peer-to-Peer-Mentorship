@@ -242,74 +242,15 @@ This PRD documents **11 edge cases** across three categories:
 | Email delivery failure | Retry ×3 within 5 min; fallback in-app notification |
 | Stale "Live Now" status | Auto-update within 60 sec of disconnect; badge removed immediately |
 
----
-
-## 📁 Document Structure
-
-```
-udemy-p2p-mentorship-prd/
-│
-├── README.md                          ← You are here
-│
-├── PRD/
-│   ├── Udemy_PRD_Peer_Mentorship.docx ← Full PRD (Word format)
-│   └── PRD___Udemy.txt                ← Raw PRD draft
-│
-├── Wireframes/
-│   ├── Screen_1_Mentorship_Discovery.jpg  ← Mentor discovery page
-│   ├── Screen_2_Mentor_Profile_Booking.jpg ← Profile + booking flow
-│   └── Screen_3_Mentor_Dashboard.jpg      ← Mentor admin dashboard
-│
-└── Assets/
-    └── linkedin_posts.md              ← LinkedIn post drafts
-```
-
----
-
-## 📖 How to Use This PRD
-
-This PRD is designed to be **immediately usable** by cross-functional teams:
-
-**For Engineers** — Jump to Section 6 (Requirements) for technical specs, integrations, and NFRs. Edge cases in Section 8 cover system behaviours that need to be built.
-
-**For Designers** — Section 6.2 (Design Requirements) and Section 7 (Wireframes) cover every screen. Section 4 (User Stories + Acceptance Criteria) defines pass/fail conditions for each UI state.
-
-**For Data / Analytics** — Section 9 (Success Metrics) includes baselines, 6-month targets, and a quarterly review framework ready to be loaded into any tracking tool.
-
-**For PMs building their portfolio** — This PRD demonstrates: persona prioritization rationale, constraint-based feature design, structured edge case thinking, and a metric framework with review cadence — not just targets.
-
----
-
 ## 👋 About the Author
 
 This PRD was written as part of a PM portfolio project exploring real-world feature design for major EdTech platforms.
 
 The goal: demonstrate how a structured product thinking process — from problem framing to metric design — translates into a document that an actual cross-functional team could ship from.
 
-> 💬 Open to feedback, collaboration, and PM conversations. Connect on [LinkedIn](#).
-
----
-
-## 📰 Read the Full Article
-
-A detailed Medium article breaking down the product thinking behind this PRD is available here:
-
-**→ [How I Designed Udemy's Missing Feature: A Peer-to-Peer Mentorship System (Full PRD Breakdown)](#)**
-
-The article covers:
-- Why I chose the Motivated Learner as the priority persona (and what I ruled out)
-- The constraint that saved the feature from failing at scale (the 2 sessions/week limit)
-- How I structured rewards so mentors stay motivated beyond the first session
-- The 3 edge cases that changed the core design
-- What I'd do differently in v2
-
----
-
-## 📜 License
+> 💬 Open to feedback, collaboration, and PM conversations.https://www.linkedin.com/in/yash-jain-product-manager-18956716/] 
 
 This PRD is shared for educational and portfolio purposes.  
 Feel free to reference, adapt, or build on it — attribution appreciated.
-
----
 
 *Version 1.0 · April 2026 · Udemy India — B2C Peer Mentorship Feature*
